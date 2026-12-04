@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RailPlus GST HSN Finder — HSN/SAC Search, Browse, Bulk &amp; Calculator</title>
+<title>Finder — GST HSN/SAC Search, Browse, Bulk &amp; Calculator</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23882aff'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='12' fill='%23fff'%3EHSN%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -436,7 +436,7 @@ footer{
   <div class="topbar-inner">
     <a class="brand" href="#search" id="brandHome">
       <span class="brand-mark">HSN</span>
-      <span>RailPlus<small>GST HSN Finder</small></span>
+      <span>Finder<small>GST HSN Lookup</small></span>
     </a>
     <nav class="nav-tabs" aria-label="Primary tools">
       <button type="button" class="nav-tab active" data-tab="search">Search</button>
@@ -687,7 +687,7 @@ footer{
               <th>Code</th>
               <th>Type</th>
               <th>Description</th>
-              <th>GST / IGST</th>
+              <th>Tax Rate</th>
               <th>Confidence</th>
               <th>Notification</th>
             </tr>
@@ -1090,7 +1090,7 @@ function render(item,autoExpandTree){
     const grid=el('div','','rates-grid');
     for(const r of rates){
       const box=el('div','','rate-box');
-      box.append(el('strong','GST / IGST: '+pct(r.igst)));
+      box.append(el('strong','Tax Rate: '+pct(r.igst)));
       box.append(el('div',`CGST: ${pct(r.cgst)}  |  SGST: ${pct(r.sgst)}  |  IGST: ${pct(r.igst)}`,'rate-split'));
       const cond=r.condition_text||r.condition||r.conditions;
       if(cond) box.append(el('div',String(cond),'rate-meta'));
