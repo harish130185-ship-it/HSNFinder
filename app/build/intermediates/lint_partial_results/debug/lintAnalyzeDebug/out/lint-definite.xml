@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="incidents">
+
+    <incident
+        id="SetJavaScriptEnabled"
+        severity="warning"
+        message="Using `setJavaScriptEnabled` can introduce XSS vulnerabilities into your application, review carefully">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/railplus/hsn/MainActivity.java"
+            line="5"
+            column="139"
+            startOffset="358"
+            endLine="5"
+            endColumn="183"
+            endOffset="402"/>
+    </incident>
+
+</incidents>

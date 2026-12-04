@@ -1,0 +1,7 @@
+com.railplus.hsn.app-pngs-0 D:\HSN_Finder\app\build\generated\res\pngs\debug
+com.railplus.hsn.app-resValues-1 D:\HSN_Finder\app\build\generated\res\resValues\debug
+com.railplus.hsn.app-packageDebugResources-2 D:\HSN_Finder\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.railplus.hsn.app-packageDebugResources-3 D:\HSN_Finder\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.railplus.hsn.app-debug-4 D:\HSN_Finder\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.railplus.hsn.app-debug-5 D:\HSN_Finder\app\src\debug\res
+com.railplus.hsn.app-main-6 D:\HSN_Finder\app\src\main\res

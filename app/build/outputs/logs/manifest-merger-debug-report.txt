@@ -1,0 +1,53 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:1-521
+	package
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:70-131
+	android:name
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:87-129
+application
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:131-510
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:131-510
+	android:extractNativeLibs
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:144-179
+	android:theme
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:180-243
+	android:usesCleartextTraffic
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:244-280
+activity#com.railplus.hsn.MainActivity
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:281-496
+	android:exported
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:320-343
+	android:name
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:291-319
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:344-485
+action#android.intent.action.MAIN
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:359-410
+	android:name
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:367-408
+category#android.intent.category.LAUNCHER
+ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:410-469
+	android:name
+		ADDED from D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:420-467
+uses-sdk
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\HSN_Finder\app\src\main\AndroidManifest.xml

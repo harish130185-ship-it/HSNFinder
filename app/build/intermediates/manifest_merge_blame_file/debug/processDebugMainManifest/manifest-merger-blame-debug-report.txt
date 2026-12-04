@@ -1,0 +1,44 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.railplus.hsn"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:70-131
+11-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:87-129
+12
+13    <application
+13-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:131-510
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:label="RailPlus HSN Finder"
+16-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:144-179
+17        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+17-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:180-243
+18        android:usesCleartextTraffic="false" >
+18-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:244-280
+19        <activity
+19-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:281-496
+20            android:name="com.railplus.hsn.MainActivity"
+20-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:291-319
+21            android:exported="true" >
+21-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:320-343
+22            <intent-filter>
+22-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:344-485
+23                <action android:name="android.intent.action.MAIN" />
+23-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:359-410
+23-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:367-408
+24
+25                <category android:name="android.intent.category.LAUNCHER" />
+25-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:410-469
+25-->D:\HSN_Finder\app\src\main\AndroidManifest.xml:1:420-467
+26            </intent-filter>
+27        </activity>
+28    </application>
+29
+30</manifest>
